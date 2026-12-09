@@ -146,6 +146,19 @@
       "contentDigest": "ac5de41132c8e6c79a7b65920c30b1123441304ff61b13941198f31030fb0274",
       "providerUserMessageId": "304073f8-23b5-47b7-b132-8b9b6ed760b2",
       "providerAssistantMessageId": "9d85a5e1-db97-41a3-aa9c-61ccef19f37c"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796481734270-6m3jym0",
+      "userTurnOrdinal": 13,
+      "state": "accepted",
+      "localMessageId": "msg-1796481734239-oinqqwu",
+      "timestamp": 1796481734239,
+      "rawDisplayText": "raw又多了两篇",
+      "canonicalText": "raw又多了两篇",
+      "images": [],
+      "contentDigest": "68d0f34a421e334a19da0d2e875af4ecd39748fe6449f130a667982fbe23a256",
+      "providerUserMessageId": "2bacdc0f-0d5c-4297-a425-8a6f0690d8cf"
     }
   ]
 }
